@@ -20,6 +20,9 @@ const Navbar = () => {
         <h3 className="font-bold text-white">Logo</h3>
       </div>
       <div className="flex justify-center gap-5">
+        <Link href={"/server-action"} className="font-semibold text-white">
+          ServerAction
+        </Link>
         <Link href={"/"} className="font-semibold text-white">
           Home
         </Link>
